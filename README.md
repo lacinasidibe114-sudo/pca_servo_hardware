@@ -1,7 +1,21 @@
-```markdown
-# PCA9685 Servo Hardware Interface (ROS 2)
+<div align="center">
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:070A10,55:0B2A33,100:0FB5A0&text=pca_servo_hardware&fontColor=E8F3F1&fontSize=46&fontAlignY=36&desc=N%20servomoteurs%20via%20PCA9685%20%C2%B7%20ros2_control&descAlignY=57&descSize=17&animation=fadeIn" alt="pca_servo_hardware : N servomoteurs via PCA9685 · ros2_control" width="100%" />
+
+<p>
+  <img src="https://img.shields.io/badge/ROS%202-Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2 Humble" />
+  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ 17" />
+  <img src="https://img.shields.io/badge/ros2__control-hardware-0F766E?style=flat-square" alt="ros2_control hardware" />
+  <img src="https://img.shields.io/badge/MoveIt%202-planification-1E40AF?style=flat-square" alt="MoveIt 2 planification" />
+  <img src="https://img.shields.io/badge/Arduino-firmware-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino firmware" />
+  <img src="https://img.shields.io/badge/Licence-Apache%202.0-64748B?style=flat-square" alt="Licence Apache 2.0" />
+</p>
+
+<p><b><a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · <a href="https://github.com/lacinasidibe114-sudo">Tous mes projets</a></b></p>
+
+<sub>Boîte à outils <code>ros2_control</code> : <a href="https://github.com/lacinasidibe114-sudo/jga25_hardware">jga25_hardware</a> · <a href="https://github.com/lacinasidibe114-sudo/servo_moteur">servo_moteur</a> · <a href="https://github.com/lacinasidibe114-sudo/mpu6050_hardware">mpu6050_hardware</a> · <a href="https://github.com/lacinasidibe114-sudo/battery_hardware">battery_hardware</a> · <b>pca_servo_hardware</b></sub>
+
+</div>
 
 Ce package fournit une interface matérielle (`ros2_control` SystemInterface) générique, robuste et sécurisée pour piloter **N servomoteurs** via un contrôleur PWM **PCA9685** et un Arduino.
 
@@ -165,3 +179,13 @@ Voir le fichier [LICENSE](LICENSE) pour plus d'informations.
 
 ## 👨‍💻 Auteur
 **Lacina Sidibe** (PFE 2027)
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0FB5A0,45:0B2A33,100:070A10" width="100%" alt="" />
+
+<sub><b>Lacina Sidibé</b> · Élève-ingénieur Robotique &amp; IA · <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · en recherche de PFE 2027</sub>
+
+</div>
